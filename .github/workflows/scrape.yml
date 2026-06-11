@@ -1,0 +1,43 @@
+name: Update Laptop List
+
+on:
+  schedule:
+    - cron: '0 0 * * 1,5'  # Run every Monday and Friday at midnight UTC
+  workflow_dispatch:  # Allow manual trigger
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        token: ${{ secrets.GITHUB_TOKEN }}
+    
+    - name: Set up Go
+      uses: actions/setup-go@v5
+      with:
+        go-version: '1.21'
+    
+    - name: Cache Go modules
+      uses: actions/cache@v3
+      with:
+        path: ~/go/pkg/mod
+        key: ${{ runner.os }}-go-${{ hashFiles('**/go.sum') }}
+        restore-keys: |
+          ${{ runner.os }}-go-
+    
+    - name: Install dependencies
+      working-directory: ./scraper
+      run: go mod tidy
+    
+    - name: Run scraper
+      working-directory: ./scraper
+      run: go run main.go
+    
+    - name: Commit changes
+      run: |
+        git config --local user.email "action@github.com"
+        git config --local user.name "GitHub Action"
+        git add README.md laptops.json
+        git diff --quiet && git diff --staged --quiet || (git commit -m "Update laptop listings - $(date +%Y-%m-%d)" && git push)
