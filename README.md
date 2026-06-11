@@ -8,11 +8,11 @@ ThinkPads, Latitudes, EliteBooks - the good stuff that lasts.
 
 _Last updated: 2026-06-11_
 
-**39 laptops** | Rs. 59,000.00 - Rs. 132,000.00
+**39 laptops** (5 ThinkPads) | Rs. 59,000.00 - Rs. 132,000.00
 
 | # | Model | Brand | Price | Store |
 |---|-------|-------|-------|-------|
-| 1 | Lenovo ThikPad T440p i7 4th gen 8gb Ram 1gb Nvidia G... | Lenovo | Rs. 59,000.00 | [lapshop.lk](https://www.lapshop.lk/product/lenovo-thikpad-t440p-i7-4th-gen-8gb-ram-1gb-nvidia-graphics) |
+| **1** | **Lenovo ThikPad T440p i7 4th gen 8gb Ram 1gb Nvidia G...** | **Lenovo** | **Rs. 59,000.00** | **[lapshop.lk](https://www.lapshop.lk/product/lenovo-thikpad-t440p-i7-4th-gen-8gb-ram-1gb-nvidia-graphics)** |
 | 2 | Dell Latitude 7480 Intel Core i5 6th Gen | Dell | Rs. 67,000.00 | [lapshop.lk](https://www.lapshop.lk/product/dell-latitude-7480-intel-core-i5-6th-gen) |
 | 3 | DELL LATITUDE 5400 -CORE I5 8TH GEN 8GB RAM 256GB NV... | Dell | Rs. 69,000.00 | [mdcomputers.lk](https://mdcomputers.lk/product/dell-latitude-5400-core-i7-8th-gen-8gb-ram-256gb-nvme-ssd-laptop/) |
 | 4 | HP ProBook 650 G2 Intel Core i5 6th Gen | HP | Rs. 70,000.00 | [lapshop.lk](https://www.lapshop.lk/product/hp-probook-650-g2-intel-core-i5-6th-gen) |
@@ -21,11 +21,11 @@ _Last updated: 2026-06-11_
 | 7 | DELL LATITUDE 5400 CORE I5 8TH GEN - 8GB RAM -256GB ... | Dell | Rs. 79,000.00 | [mdcomputers.lk](https://mdcomputers.lk/product/dell-latitude-5400-core-i5-8th-gen-8gb-ram-256gb-nvme-ssd-used-touch-laptop/) |
 | 8 | HP PROBOOK 645 G4 - RYZEN 7 / 8GB RAM / 256GB NVME SSD | HP | Rs. 79,000.00 | [mdcomputers.lk](https://mdcomputers.lk/product/hp-probook-645-g4-ryzen-7-8gb-ram-256gb-nvme-ssd-used-laptop/) |
 | 9 | DELL LATITUDE 7400 INTEL CORE I5 8TH GEN 8GB RAM 256... | Dell | Rs. 79,000.00 | [mdcomputers.lk](https://mdcomputers.lk/product/dell-latitude-7400-intel-core-i7-8th-gen-8gb-ram-256gb-nvme-used-laptop/) |
-| 10 | LENOVO THINKPAD T490 - INTEL CORE I7 8TH GEN 8GB RAM... | ThinkPad | Rs. 79,000.00 | [mdcomputers.lk](https://mdcomputers.lk/product/thinkpad-t490i5-8th-gen-8gb-ram-256gb-nvme-ssd-laptops/) |
-| 11 | Lenovo Thinkpad T470p i7 7700HQ 16GB DDR4 RAM 2GB NV... | ThinkPad | Rs. 79,900.00 | [lapshop.lk](https://www.lapshop.lk/product/lenovo-thinkpad-t470p-i7-7700hq-16gb-ddr4-ram-2gb-nvidia-vga-256gb-ssd-14inch-hd-display) |
+| **10** | **LENOVO THINKPAD T490 - INTEL CORE I7 8TH GEN 8GB RAM...** | **Lenovo** | **Rs. 79,000.00** | **[mdcomputers.lk](https://mdcomputers.lk/product/thinkpad-t490i5-8th-gen-8gb-ram-256gb-nvme-ssd-laptops/)** |
+| **11** | **Lenovo Thinkpad T470p i7 7700HQ 16GB DDR4 RAM 2GB NV...** | **Lenovo** | **Rs. 79,900.00** | **[lapshop.lk](https://www.lapshop.lk/product/lenovo-thinkpad-t470p-i7-7700hq-16gb-ddr4-ram-2gb-nvidia-vga-256gb-ssd-14inch-hd-display)** |
 | 12 | Dell latitude 5410 i5 10th Gen | Dell | Rs. 85,000.00 | [lapshop.lk](https://www.lapshop.lk/product/dell-latitude-5410-i5-10th-gen) |
 | 13 | DELL LATITUDE 7400 - INTEL CORE I7 8TH GEN / 8GB RAM... | Dell | Rs. 85,000.00 | [mdcomputers.lk](https://mdcomputers.lk/product/dell-latitude-7400-intel-core-i5-8th-gen-8gb-ram-256gb-nvme-used-laptop/) |
-| 14 | LENOVO THINKPAD X1 CARBON - CORE I5 8TH / 8GB Ram / ... | ThinkPad | Rs. 88,500.00 | [mdcomputers.lk](https://mdcomputers.lk/product/thinkpad-x1-carbon-i5-8th-8gb-ram-256gb-nvme-ssd-laptops/) |
+| **14** | **LENOVO THINKPAD X1 CARBON - CORE I5 8TH / 8GB Ram / ...** | **Lenovo** | **Rs. 88,500.00** | **[mdcomputers.lk](https://mdcomputers.lk/product/thinkpad-x1-carbon-i5-8th-8gb-ram-256gb-nvme-ssd-laptops/)** |
 | 15 | DELL LATITUDE 5500 - CORE I5 8TH GEN / 8GB RAM / 256... | Dell | Rs. 89,000.00 | [mdcomputers.lk](https://mdcomputers.lk/product/dell-latitude-5500-core-i7-8th-gen-8gb-ram-256gb-nvme-ssd-used-laptop/) |
 | 16 | HP PROBOOK 450 G6 -CORE I5 8TH GEN -8GB RAM- 256GB N... | HP | Rs. 89,000.00 | [mdcomputers.lk](https://mdcomputers.lk/product/hp-probook-450-g6-i5-8th-gen-16gb-ram-256gb-nvme-ssd-laptop/) |
 | 17 | DELL LATITUDE 5410 - INTEL CORE I5 10TH GEN / 8GB RA... | Dell | Rs. 89,000.00 | [mdcomputers.lk](https://mdcomputers.lk/product/dell-latitude-5410-core-i5-10th-gen-8gb-ram-256gb-nvme-ssd-laptop/) |
@@ -39,7 +39,7 @@ _Last updated: 2026-06-11_
 | 25 | HP PROBOOK 440 G8 - INTEL CORE I5 11GEN 8GB RAM 256G... | HP | Rs. 99,000.00 | [mdcomputers.lk](https://mdcomputers.lk/product/hp-probook-440-g8-intel-core-i5-11gen-8gb-ram-256gb-nvme-ssd-used-laptop/) |
 | 26 | HP EliteBook 840 G7 Intel Core i5 10th Gen | HP | Rs. 99,999.00 | [lapshop.lk](https://www.lapshop.lk/product/hp-elitebook-840-g7-intel-core-i5-10th-gen) |
 | 27 | HP EliteBook 830 G7 Intel Core i7 10th Gen | HP | Rs. 105,000.00 | [lapshop.lk](https://www.lapshop.lk/product/hp-elitebook-830-g7-intel-core-i7-10th-gen) |
-| 28 | LENOVO X390 CORE I7 8TH GEN / 16GB RAM / 256GB NVME SSD | Lenovo | Rs. 107,000.00 | [mdcomputers.lk](https://mdcomputers.lk/product/lenovo-x390-core-i7-8th-gen-8gb-ram-256gb-nvme-ssd-used-laptop/) |
+| **28** | **LENOVO X390 CORE I7 8TH GEN / 16GB RAM / 256GB NVME SSD** | **Lenovo** | **Rs. 107,000.00** | **[mdcomputers.lk](https://mdcomputers.lk/product/lenovo-x390-core-i7-8th-gen-8gb-ram-256gb-nvme-ssd-used-laptop/)** |
 | 29 | HP ELITEBOOK X360 830 G7 - CORE I5 10TH GEN 16GB RAM... | HP | Rs. 109,000.00 | [mdcomputers.lk](https://mdcomputers.lk/product/hp-elitebook-x360-830-g7-core-i5-10th-gen-16gb-ram-256gb-nvme-used-laptop/) |
 | 30 | DELL LATITUDE 5420 - CORE I7 11TH GEN / 8GB RAM / 25... | Dell | Rs. 109,000.00 | [mdcomputers.lk](https://mdcomputers.lk/product/dell-latitude-5420-core-i7-11th-gen-8gb-ram-256gb-ssd-used-laptop/) |
 | 31 | DELL LATITUDE 5520 - CORE I5 11TH GEN / 8GB RAM / 25... | Dell | Rs. 110,000.00 | [mdcomputers.lk](https://mdcomputers.lk/product/dell-latitude-5520-intel-core-i5-11th-gen-16gb-ram-256gb-ssd/) |

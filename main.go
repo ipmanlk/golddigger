@@ -80,7 +80,8 @@ func extractBrand(name string) string {
 	lower := strings.ToLower(name)
 	switch {
 	case strings.Contains(lower, "thinkpad"):
-		return "ThinkPad"
+		// ThinkPad is a Lenovo product line
+		return "Lenovo"
 	case strings.Contains(lower, "dell"):
 		return "Dell"
 	case strings.Contains(lower, "lenovo"):
@@ -91,6 +92,24 @@ func extractBrand(name string) string {
 		return "HP"
 	}
 	return ""
+}
+
+func isThinkPad(name string) bool {
+	lower := strings.ToLower(name)
+	// Handle common typos: ThikPad, ThinkpPad, etc
+	return strings.Contains(lower, "thinkpad") || 
+	       strings.Contains(lower, "thikpad") || 
+	       strings.Contains(lower, "think pad") ||
+	       strings.Contains(lower, "thik pad") ||
+	       strings.Contains(lower, "t490") ||
+	       strings.Contains(lower, "t480") ||
+	       strings.Contains(lower, "t470") ||
+	       strings.Contains(lower, "t460") ||
+	       strings.Contains(lower, "t450") ||
+	       strings.Contains(lower, "t440") ||
+	       strings.Contains(lower, "x1 carbon") ||
+	       strings.Contains(lower, "x390") ||
+	       strings.Contains(lower, "x280")
 }
 
 func extractSpecs(n string) string {
@@ -173,6 +192,13 @@ func writeMarkdown(laptops []Laptop, file string) {
 	f, _ := os.Create(file)
 	defer f.Close()
 
+	thinkpadCount := 0
+	for _, l := range laptops {
+		if isThinkPad(l.Name) {
+			thinkpadCount++
+		}
+	}
+
 	fmt.Fprintf(f, "# Used Laptop Tracker\n\n")
 	fmt.Fprintf(f, "A curated list of used business laptops from Sri Lankan stores.\n\n")
 	fmt.Fprintf(f, "For students, enthusiasts, and anyone tired of overpriced plastic garbage.\n\n")
@@ -185,7 +211,7 @@ func writeMarkdown(laptops []Laptop, file string) {
 		return
 	}
 	
-	fmt.Fprintf(f, "**%d laptops** | Rs. %s - Rs. %s\n\n", len(laptops), formatPrice(laptops[0].Price), formatPrice(laptops[len(laptops)-1].Price))
+	fmt.Fprintf(f, "**%d laptops** (%d ThinkPads) | Rs. %s - Rs. %s\n\n", len(laptops), thinkpadCount, formatPrice(laptops[0].Price), formatPrice(laptops[len(laptops)-1].Price))
 	fmt.Fprintf(f, "| # | Model | Brand | Price | Store |\n")
 	fmt.Fprintf(f, "|---|-------|-------|-------|-------|\n")
 
@@ -194,8 +220,16 @@ func writeMarkdown(laptops []Laptop, file string) {
 		if len(m) > 55 {
 			m = m[:52] + "..."
 		}
-		fmt.Fprintf(f, "| %d | %s | %s | Rs. %s | [%s](%s) |\n",
-			i+1, strings.ReplaceAll(m, "|", "\\|"), l.Brand, formatPrice(l.Price), l.Source, l.Link)
+		
+		modelCol := strings.ReplaceAll(m, "|", "\\|")
+		
+		if isThinkPad(l.Name) {
+			fmt.Fprintf(f, "| **%d** | **%s** | **%s** | **Rs. %s** | **[%s](%s)** |\n",
+				i+1, modelCol, l.Brand, formatPrice(l.Price), l.Source, l.Link)
+		} else {
+			fmt.Fprintf(f, "| %d | %s | %s | Rs. %s | [%s](%s) |\n",
+				i+1, modelCol, l.Brand, formatPrice(l.Price), l.Source, l.Link)
+		}
 	}
 
 	fmt.Fprintf(f, "\n---\n\n")
