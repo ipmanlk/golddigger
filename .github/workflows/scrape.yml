@@ -31,7 +31,7 @@ jobs:
       run: go mod tidy
     
     - name: Run scraper
-      run: go run main.go
+      run: go run .
     
     - name: Commit changes
       run: |
