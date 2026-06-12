@@ -28,11 +28,9 @@ jobs:
           ${{ runner.os }}-go-
     
     - name: Install dependencies
-      working-directory: ./scraper
       run: go mod tidy
     
     - name: Run scraper
-      working-directory: ./scraper
       run: go run main.go
     
     - name: Commit changes
